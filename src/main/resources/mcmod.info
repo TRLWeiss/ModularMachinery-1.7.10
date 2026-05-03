@@ -1,0 +1,14 @@
+[{
+  "modid": "modularmachinery",
+  "name": "Modular Machinery",
+  "description": "Custom multiblock machines with configurable recipes. Define multiblock structures via JSON and create recipes using JSON or MineTweaker3.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["hellfirepvp", "Community Edition"],
+  "credits": "Ported from Modular Machinery Community Edition (1.12.2) to 1.7.10",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}]

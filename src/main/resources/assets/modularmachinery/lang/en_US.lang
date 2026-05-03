@@ -1,0 +1,35 @@
+tile.modularmachinery.controller.name=Modular Machinery Controller
+tile.modularmachinery.factorycontroller.name=Modular Machinery Factory Controller
+tile.modularmachinery.casing.name=Machine Casing
+tile.modularmachinery.itembus.name=Item Bus
+tile.modularmachinery.itembus.input.name=Item Input Bus
+tile.modularmachinery.itembus.output.name=Item Output Bus
+tile.modularmachinery.fluidbus.name=Fluid Bus
+tile.modularmachinery.fluidbus.input.name=Fluid Input Bus
+tile.modularmachinery.fluidbus.output.name=Fluid Output Bus
+tile.modularmachinery.energybus.name=Energy Bus
+tile.modularmachinery.energybus.input.name=Energy Input Bus
+tile.modularmachinery.energybus.output.name=Energy Output Bus
+tile.modularmachinery.smartinterface.name=Smart Interface
+
+itemGroup.modularmachinery=Modular Machinery
+
+gui.modularmachinery.controller.title=Machine Controller
+gui.modularmachinery.controller.progress=Progress
+gui.modularmachinery.controller.energy=Energy
+gui.modularmachinery.controller.no_machine=No Machine Formed
+gui.modularmachinery.controller.recipe=Recipe
+gui.modularmachinery.controller.time=Time
+gui.modularmachinery.controller.ticks=ticks
+
+gui.modularmachinery.factory.title=Factory Controller
+gui.modularmachinery.factory.threads=Threads
+gui.modularmachinery.factory.active=Active
+gui.modularmachinery.factory.paused=Paused
+
+command.modularmachinery.reload=Recipes reloaded
+command.modularmachinery.list=Registered machines:
+command.modularmachinery.no_machines=No machines registered
+
+jei.modularmachinery.category=Modular Machinery
+jei.modularmachinery.structure=Structure Preview

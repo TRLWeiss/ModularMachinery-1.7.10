@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+eclipse/
+
+# Minecraft
+run/
+*.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MCP
+forge/
+mcp/

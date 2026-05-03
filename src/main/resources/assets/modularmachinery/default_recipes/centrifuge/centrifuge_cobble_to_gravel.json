@@ -1,0 +1,24 @@
+{
+  "machine": "iron_centrifuge",
+  "registryName": "iron_centrifuge_cobble_to_gravel",
+  "recipeTime": 100,
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 32
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:cobblestone",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "minecraft:gravel",
+      "amount": 1
+    }
+  ]
+}

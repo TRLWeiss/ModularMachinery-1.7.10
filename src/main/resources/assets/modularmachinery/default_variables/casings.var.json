@@ -1,0 +1,28 @@
+{
+  "casings_all": [
+    "modularmachinery:casing@0",
+    "modularmachinery:casing@1",
+    "modularmachinery:itembus@0",
+    "modularmachinery:itembus@1",
+    "modularmachinery:fluidbus@0",
+    "modularmachinery:fluidbus@1",
+    "modularmachinery:energybus@0",
+    "modularmachinery:energybus@1"
+  ],
+  "casings_decorative": [
+    "modularmachinery:casing@0",
+    "modularmachinery:casing@1"
+  ],
+  "casings_item": [
+    "modularmachinery:itembus@0",
+    "modularmachinery:itembus@1"
+  ],
+  "casings_fluid": [
+    "modularmachinery:fluidbus@0",
+    "modularmachinery:fluidbus@1"
+  ],
+  "casings_energy": [
+    "modularmachinery:energybus@0",
+    "modularmachinery:energybus@1"
+  ]
+}

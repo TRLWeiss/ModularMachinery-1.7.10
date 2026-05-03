@@ -1,0 +1,18 @@
+// Init script to fix ForgeGradle 1.2 download URLs
+// The old S3 URLs no longer work, so we override the download tasks
+
+allprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('minecraft')) {
+            // Override the downloadClient task
+            def downloadClient = project.tasks.findByName('downloadClient')
+            if (downloadClient != null) {
+                downloadClient.setEnabled(false)
+            }
+            def downloadServer = project.tasks.findByName('downloadServer')
+            if (downloadServer != null) {
+                downloadServer.setEnabled(false)
+            }
+        }
+    }
+}
